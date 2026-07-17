@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "package": "@dollardonationclub/impactapi-js",
+  "version": "0.5.1",
+  "files": [
+    {
+      "path": ".github/workflows/publish.yml",
+      "sha256": "3ab3e293685ee081d42cfa67661d5872a4d8d43b73df1a83bf9fff64da4f6348",
+      "size": 1361
+    },
+    {
+      "path": "dist/index.d.ts",
+      "sha256": "ba573e561f7888a3f0376c781653a41ff29d740c3e14bb42a7e6aa7c7fa36d5b",
+      "size": 14756
+    },
+    {
+      "path": "dist/index.js",
+      "sha256": "72c35ef1ae9a5f0c606b7fd86cfa3078b4690239a819cf3c5edba655b3f13244",
+      "size": 27868
+    },
+    {
+      "path": "dist/index.js.map",
+      "sha256": "cc49d2dcc22e5aabea1325a09125c4f54c52882cc61af1329c90e0021badcd87",
+      "size": 76606
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "07bf440522e060717e50e887ce44725a5396a71d30d8f05e5c529948d740a355",
+      "size": 1060
+    },
+    {
+      "path": "package.json",
+      "sha256": "849becae78f59a0c3af6c119e4af2578b394c62465c6c29b7a58e03495b44534",
+      "size": 974
+    },
+    {
+      "path": "README.md",
+      "sha256": "b77061bedf106815a95bae9a03d75c7dbdd9a5d8ff700f30a5d3ef7c6e9d67d5",
+      "size": 15597
+    },
+    {
+      "path": "RELEASE-MIRROR.md",
+      "sha256": "7c65ba56cc1d6bf713f1bbf58b8e8c8d0238857ee0b947a21a2f97080810b861",
+      "size": 294
+    },
+    {
+      "path": "src/config.ts",
+      "sha256": "cf89dce0177907a6ba14dcc1867ea3c363cc48718f0fd91858438ccce195cda2",
+      "size": 310
+    },
+    {
+      "path": "src/index.ts",
+      "sha256": "df2e6a06994d8b749d5cbbef08206348a98c8097dddd1ede40deb622c398fee8",
+      "size": 1260
+    },
+    {
+      "path": "src/metrics-widget-client.ts",
+      "sha256": "fb1e5736750edb2ba6f4d83b84a7c16641e96c4ac6f1628299db685f539da5d1",
+      "size": 14462
+    },
+    {
+      "path": "src/widget-client.ts",
+      "sha256": "0a201daf0927d1d4e74d6c89a6ed1a636058c230cfd5cdf9cb28aff02a52b8dc",
+      "size": 20467
+    }
+  ]
+}

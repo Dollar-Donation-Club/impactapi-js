@@ -1,0 +1,44 @@
+{
+  "name": "@dollardonationclub/impactapi-js",
+  "version": "0.5.1",
+  "description": "JavaScript SDK for integrating the DDC Impact Widget into any website",
+  "keywords": [
+    "widget",
+    "sdk",
+    "impact",
+    "donation",
+    "dollardonationclub",
+    "impactapi",
+    "ddc",
+    "iframe",
+    "embed"
+  ],
+  "license": "MIT",
+  "author": "Dollar Donation Club",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Dollar-Donation-Club/impactapi-js.git"
+  },
+  "homepage": "https://github.com/Dollar-Donation-Club/impactapi-js#readme",
+  "bugs": {
+    "url": "https://github.com/Dollar-Donation-Club/impactapi-js/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
